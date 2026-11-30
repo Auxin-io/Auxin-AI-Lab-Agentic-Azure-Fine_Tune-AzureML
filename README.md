@@ -17,7 +17,7 @@ User -> M365 Copilot -> Bot Service -> Foundry agent (gpt-4.1-mini) -> OpenAPI t
 
 ## Workflow diagram
 The diagram below shows the workflow of the project.
-<img width="3452" height="1593" alt="AI Project#1 - Doc Intel AWS v2 - Fine-Tune-Flow" src="https://github.com/user-attachments/assets/f719add2-bedb-42c9-be02-a4940ba7bf68" />
+<img alt="AI Project#1 - Doc Intel AWS v2 - Fine-Tune-Flow" src="docs/workflow.png">
 
 Left to right: the ingestion resource group turns generated PDFs into the closed-book
 JSONL **(already done for the data ingestion)**; Azure ML registers it as data assets,
